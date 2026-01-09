@@ -1,21 +1,20 @@
-const mongoose = require('mongoose');
+const mongoose = require("mongoose");
 
 
 const ownerSchema = mongoose.Schema({
-    fullname:
-    {
-        type:String,
-        minLength:3,
-        trim: true,
+    fullName: {
+        type: String,
+        minLength: 3,
+        trim: true
     },
-    email:String,
-    password:String,
-    products:{
-        type:Array,
-        default:[]
+    email: String,
+    password: String,
+    products: {
+        type: Array,
+        default: []
     },
-    picture : String,
-    gstin:String
+    picture: String,
+    gstin: String
 });
 
-module.export =  mongoose.model('owner',ownerSchema)
+module.exports = mongoose.model("owner", ownerSchema);

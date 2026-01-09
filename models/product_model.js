@@ -1,7 +1,10 @@
 const mongoose = require('mongoose');
 
 const productSchema = mongoose.Schema({
-    image:String,
+    image: {
+    data: Buffer,
+    contentType: String
+    },
     name:String,
     price:Number,
     discount:{
@@ -13,4 +16,4 @@ const productSchema = mongoose.Schema({
     textcolor: String
 });
 
-module.export =  mongoose.model('product',productSchema)
+module.exports =  mongoose.model('product',productSchema)
